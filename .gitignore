@@ -1,0 +1,12 @@
+# Eseguibili compilati
+server
+client
+
+# File oggetto e temporanei
+*.o
+*.out
+
+# File di sistema / IDE
+.DS_Store
+.idea/
+.vscode/
